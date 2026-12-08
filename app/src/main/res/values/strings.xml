@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TechMarket</string>
+    <string name="titulo_bienvenida">Bienvenido a TechMarket</string>
+    <string name="descripcion_bienvenida">Tu tienda de tecnología</string>
+    <string name="registro">Registrarse</string>
+    <string name="catalogo">Catálogo TechMarket</string>
+    <string name="moviles">Móviles</string>
+    <string name="ordenadores">Ordenadores</string>
+    <string name="accesorios">Accesorios</string>
+    <string name="comprar">Comprar producto</string>
+    <string name="volver">Volver</string>
+    <string-array name="metodos_pago">
+        <item>Tarjeta bancaria</item>
+        <item>PayPal</item>
+        <item>Transferencia bancaria</item>
+    </string-array>
+</resources>

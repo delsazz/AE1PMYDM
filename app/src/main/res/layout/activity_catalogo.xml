@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logotipo TechMarket" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Catálogo de productos"
+            android:textColor="@color/azul_oscuro"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona una categoría"
+            android:textColor="@color/texto_secundario"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/botonMoviles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/moviles"
+            android:textColor="@color/blanco"
+            android:backgroundTint="@color/azul"
+            android:layout_marginBottom="15dp" />
+
+        <Button
+            android:id="@+id/botonOrdenadores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ordenadores"
+            android:textColor="@color/blanco"
+            android:backgroundTint="@color/azul"
+            android:layout_marginBottom="15dp" />
+
+        <Button
+            android:id="@+id/botonAccesorios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/accesorios"
+            android:textColor="@color/blanco"
+            android:backgroundTint="@color/azul" />
+    </LinearLayout>
+</ScrollView>

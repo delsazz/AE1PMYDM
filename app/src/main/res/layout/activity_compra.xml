@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logotipo TechMarket" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Formulario de compra"
+            android:textColor="@color/azul_oscuro"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Producto seleccionado:"
+            android:textColor="@color/texto_secundario"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/txtProductoSeleccionado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/azul_oscuro"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtPrecioUnitario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/azul"
+            android:textSize="18sp"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/campoNombreCompra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre completo"
+            android:inputType="textPersonName"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/campoCorreoCompra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Correo electrónico"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/campoTelefonoCompra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teléfono"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/campoDireccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dirección de envío"
+            android:inputType="textPostalAddress"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/campoCantidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cantidad de productos"
+            android:inputType="number"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Método de pago"
+            android:textColor="@color/texto_principal"
+            android:textSize="16sp"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPago"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/metodos_pago"
+            android:padding="10dp" />
+
+        <CheckBox
+            android:id="@+id/checkCondiciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acepto las condiciones de compra"
+            android:textColor="@color/texto_principal"
+            android:layout_marginTop="15dp" />
+
+        <Button
+            android:id="@+id/botonComprar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Realizar compra"
+            android:textColor="@color/blanco"
+            android:backgroundTint="@color/azul"
+            android:layout_marginTop="20dp" />
+    </LinearLayout>
+</ScrollView>
