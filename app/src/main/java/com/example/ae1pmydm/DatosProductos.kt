@@ -3,15 +3,12 @@ object DatosProductos {
 
     // Crear la lista de productos
     val productos = listOf(
-
-        // MÓVILES
-
         Producto(
             "iPhone 15",
             "Móviles",
             "Smartphone Apple con pantalla OLED de 6,1 pulgadas y cámara de alta calidad.",
             799.99,
-            "img/iphone_15.jpg"
+            "img/productos/iphone_15.jpg"
         ),
 
         Producto(
@@ -19,7 +16,7 @@ object DatosProductos {
             "Móviles",
             "Smartphone Samsung con pantalla AMOLED y gran rendimiento.",
             849.99,
-            "img/samsung_s24.jpg"
+            "img/productos/samsung_s24.jpg"
         ),
 
         Producto(
@@ -27,7 +24,7 @@ object DatosProductos {
             "Móviles",
             "Móvil Google con cámara avanzada y funciones inteligentes.",
             699.99,
-            "img/google_pixel_9.jpg"
+            "img/productos/google_pixel_9.jpg"
         ),
 
         Producto(
@@ -35,7 +32,7 @@ object DatosProductos {
             "Móviles",
             "Smartphone Xiaomi con pantalla de gran calidad y carga rápida.",
             649.99,
-            "img/xiaomi_14.jpg"
+            "img/productos/xiaomi_14.jpg"
         ),
 
         Producto(
@@ -43,17 +40,15 @@ object DatosProductos {
             "Móviles",
             "Móvil de alto rendimiento con pantalla AMOLED y batería de larga duración.",
             749.99,
-            "img/oneplus_12.jpg"
+            "img/productos/oneplus_12.jpg"
         ),
-
-        // ORDENADORES
 
         Producto(
             "MacBook Air",
             "Ordenadores",
             "Portátil ligero de Apple ideal para trabajar y estudiar.",
             1199.99,
-            "img/macbook_air.jpg"
+            "img/productos/macbook_air.jpg"
         ),
 
         Producto(
@@ -61,7 +56,7 @@ object DatosProductos {
             "Ordenadores",
             "Ordenador portátil con pantalla de alta resolución y gran potencia.",
             1399.99,
-            "img/dell_xps.jpg"
+            "img/productos/dell_xps.jpg"
         ),
 
         Producto(
@@ -69,7 +64,7 @@ object DatosProductos {
             "Ordenadores",
             "Portátil versátil para tareas diarias y entretenimiento.",
             799.99,
-            "img/hp_pavilion.jpg"
+            "img/productos/hp_pavilion.jpg"
         ),
 
         Producto(
@@ -77,7 +72,7 @@ object DatosProductos {
             "Ordenadores",
             "Ordenador portátil con buen rendimiento para estudiar y trabajar.",
             649.99,
-            "img/lenovo_ideapad.jpg"
+            "img/productos/lenovo_ideapad.jpg"
         ),
 
         Producto(
@@ -85,7 +80,7 @@ object DatosProductos {
             "Ordenadores",
             "Portátil compacto con pantalla de gran calidad.",
             1099.99,
-            "img/asus_zenbook.jpg"
+            "img/productos/asus_zenbook.jpg"
         ),
 
 
@@ -94,7 +89,7 @@ object DatosProductos {
             "Accesorios",
             "Auriculares inalámbricos con sonido de alta calidad.",
             79.99,
-            "img/auriculares.jpg"
+            "img/productos/auriculares.jpg"
         ),
 
         Producto(
@@ -102,7 +97,7 @@ object DatosProductos {
             "Accesorios",
             "Ratón ergonómico diseñado para videojuegos.",
             39.99,
-            "img/raton_gaming.jpg"
+            "img/productos/raton_gaming.jpg"
         ),
 
         Producto(
@@ -110,7 +105,7 @@ object DatosProductos {
             "Accesorios",
             "Teclado mecánico con iluminación y teclas resistentes.",
             89.99,
-            "img/teclado_mecanico.jpg"
+            "img/productos/teclado_mecanico.jpg"
         ),
 
         Producto(
@@ -118,7 +113,7 @@ object DatosProductos {
             "Accesorios",
             "Monitor de alta resolución para trabajar y jugar.",
             199.99,
-            "img/monitor.jpg"
+            "img/productos/monitor.jpg"
         ),
 
         Producto(
@@ -126,7 +121,7 @@ object DatosProductos {
             "Accesorios",
             "Altavoz inalámbrico portátil con buena calidad de sonido.",
             59.99,
-            "img/altavoz_bluetooth.jpg"
+            "img/productos/altavoz_bluetooth.jpg"
         )
     )
 
