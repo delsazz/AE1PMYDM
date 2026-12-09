@@ -25,7 +25,7 @@ class ProductosActivity : BaseActivity() {
             val boton = vista.findViewById<Button>(R.id.botonVerProducto)
             verImagenProducto(producto.imagen, imagen)
             nombre.text = producto.nombre
-            precio.text = "${producto.precio} €"
+            precio.text = "${producto.precio}€"
             boton.setOnClickListener {
                 val intent = Intent(this, DetalleProductoActivity::class.java)
                 intent.putExtra("producto", producto.nombre)
